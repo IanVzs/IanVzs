@@ -1,0 +1,100 @@
+<svg width="1200" height="200" viewBox="0 0 1200 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">IanVzs GitHub trophies</title>
+  <desc id="desc">Generated GitHub profile trophy cards for IanVzs.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1200" y1="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d1117"/>
+      <stop offset="0.5" stop-color="#161b22"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" x2="136" y1="0" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#161b22"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="medal" x1="46" x2="90" y1="9" y2="53" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f0b72f"/>
+      <stop offset="1" stop-color="#d29922"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.121 0 0 0 0 0.463 0 0 0 0 1 0 0 0 0.45 0"/>
+      <feBlend in2="SourceGraphic"/>
+    </filter>
+    <style>
+      .heading { font: 700 18px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #58a6ff; letter-spacing: 1px; }
+      .updated { font: 500 11px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #8b949e; }
+      .rank { font: 800 18px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #0d1117; }
+      .title { font: 700 13px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #c9d1d9; }
+      .value { font: 800 22px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #58a6ff; }
+      .subtitle { font: 500 10px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #8b949e; }
+    </style>
+  </defs>
+  <rect width="1200" height="200" rx="18" fill="url(#background)"/>
+  <ellipse cx="600" cy="8" rx="420" ry="58" fill="#1f6feb" opacity="0.22" filter="url(#glow)"/>
+  <text x="22" y="27" class="heading">PROFILE TROPHIES</text>
+  <text x="1178" y="27" text-anchor="end" class="updated">updated 2026-06-29</text>
+  <g transform="translate(20 42)">
+    <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
+    <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
+    <text x="68" y="37" text-anchor="middle" class="rank">S</text>
+    <text x="68" y="72" text-anchor="middle" class="title">Code Shipper</text>
+    <text x="68" y="99" text-anchor="middle" class="value">26</text>
+    <text x="68" y="116" text-anchor="middle" class="subtitle">source repos</text>
+  </g>
+  <g transform="translate(168 42)">
+    <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
+    <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
+    <text x="68" y="37" text-anchor="middle" class="rank">B</text>
+    <text x="68" y="72" text-anchor="middle" class="title">Star Collector</text>
+    <text x="68" y="99" text-anchor="middle" class="value">29</text>
+    <text x="68" y="116" text-anchor="middle" class="subtitle">stars earned</text>
+  </g>
+  <g transform="translate(316 42)">
+    <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
+    <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
+    <text x="68" y="37" text-anchor="middle" class="rank">B</text>
+    <text x="68" y="72" text-anchor="middle" class="title">Fork Friendly</text>
+    <text x="68" y="99" text-anchor="middle" class="value">12</text>
+    <text x="68" y="116" text-anchor="middle" class="subtitle">repo forks</text>
+  </g>
+  <g transform="translate(464 42)">
+    <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
+    <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
+    <text x="68" y="37" text-anchor="middle" class="rank">S</text>
+    <text x="68" y="72" text-anchor="middle" class="title">Polyglot</text>
+    <text x="68" y="99" text-anchor="middle" class="value">14</text>
+    <text x="68" y="116" text-anchor="middle" class="subtitle">languages used</text>
+  </g>
+  <g transform="translate(612 42)">
+    <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
+    <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
+    <text x="68" y="37" text-anchor="middle" class="rank">B</text>
+    <text x="68" y="72" text-anchor="middle" class="title">Still Building</text>
+    <text x="68" y="99" text-anchor="middle" class="value">6</text>
+    <text x="68" y="116" text-anchor="middle" class="subtitle">active this year</text>
+  </g>
+  <g transform="translate(760 42)">
+    <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
+    <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
+    <text x="68" y="37" text-anchor="middle" class="rank">B</text>
+    <text x="68" y="72" text-anchor="middle" class="title">Open Source</text>
+    <text x="68" y="99" text-anchor="middle" class="value">10</text>
+    <text x="68" y="116" text-anchor="middle" class="subtitle">followers</text>
+  </g>
+  <g transform="translate(908 42)">
+    <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
+    <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
+    <text x="68" y="37" text-anchor="middle" class="rank">B</text>
+    <text x="68" y="72" text-anchor="middle" class="title">Momentum</text>
+    <text x="68" y="99" text-anchor="middle" class="value">3</text>
+    <text x="68" y="116" text-anchor="middle" class="subtitle">repos / year</text>
+  </g>
+  <g transform="translate(1056 42)">
+    <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
+    <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
+    <text x="68" y="37" text-anchor="middle" class="rank">S</text>
+    <text x="68" y="72" text-anchor="middle" class="title">Automation</text>
+    <text x="68" y="99" text-anchor="middle" class="value">∞</text>
+    <text x="68" y="116" text-anchor="middle" class="subtitle">build, test, ship</text>
+  </g>
+</svg>

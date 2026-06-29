@@ -45,7 +45,7 @@
 ## 🏆 Trophies
 
 <p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=IanVzs&theme=dracula&no-frame=true&no-bg=true&margin-w=6&row=1&column=8" />
+  <img width="100%" src="https://raw.githubusercontent.com/IanVzs/IanVzs/master/assets/trophies.svg" />
 </p>
 
 ---
