@@ -32,7 +32,7 @@
   <rect width="1200" height="200" rx="18" fill="url(#background)"/>
   <ellipse cx="600" cy="8" rx="420" ry="58" fill="#1f6feb" opacity="0.22" filter="url(#glow)"/>
   <text x="22" y="27" class="heading">PROFILE TROPHIES</text>
-  <text x="1178" y="27" text-anchor="end" class="updated">updated 2026-06-29</text>
+  <text x="1178" y="27" text-anchor="end" class="updated">updated 2026-07-01</text>
   <g transform="translate(20 42)">
     <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
     <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
