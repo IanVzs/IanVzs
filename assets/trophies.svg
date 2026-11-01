@@ -32,13 +32,13 @@
   <rect width="1200" height="200" rx="18" fill="url(#background)"/>
   <ellipse cx="600" cy="8" rx="420" ry="58" fill="#1f6feb" opacity="0.22" filter="url(#glow)"/>
   <text x="22" y="27" class="heading">PROFILE TROPHIES</text>
-  <text x="1178" y="27" text-anchor="end" class="updated">updated 2026-10-01</text>
+  <text x="1178" y="27" text-anchor="end" class="updated">updated 2026-11-01</text>
   <g transform="translate(20 42)">
     <rect width="136" height="126" rx="18" fill="url(#card)" stroke="#30363d"/>
     <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
     <text x="68" y="37" text-anchor="middle" class="rank">S</text>
     <text x="68" y="72" text-anchor="middle" class="title">Code Shipper</text>
-    <text x="68" y="99" text-anchor="middle" class="value">27</text>
+    <text x="68" y="99" text-anchor="middle" class="value">31</text>
     <text x="68" y="116" text-anchor="middle" class="subtitle">source repos</text>
   </g>
   <g transform="translate(168 42)">
@@ -46,7 +46,7 @@
     <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
     <text x="68" y="37" text-anchor="middle" class="rank">B</text>
     <text x="68" y="72" text-anchor="middle" class="title">Star Collector</text>
-    <text x="68" y="99" text-anchor="middle" class="value">30</text>
+    <text x="68" y="99" text-anchor="middle" class="value">31</text>
     <text x="68" y="116" text-anchor="middle" class="subtitle">stars earned</text>
   </g>
   <g transform="translate(316 42)">
@@ -54,7 +54,7 @@
     <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
     <text x="68" y="37" text-anchor="middle" class="rank">B</text>
     <text x="68" y="72" text-anchor="middle" class="title">Fork Friendly</text>
-    <text x="68" y="99" text-anchor="middle" class="value">11</text>
+    <text x="68" y="99" text-anchor="middle" class="value">12</text>
     <text x="68" y="116" text-anchor="middle" class="subtitle">repo forks</text>
   </g>
   <g transform="translate(464 42)">
@@ -70,7 +70,7 @@
     <circle cx="68" cy="31" r="22" fill="url(#medal)" opacity="0.95"/>
     <text x="68" y="37" text-anchor="middle" class="rank">A</text>
     <text x="68" y="72" text-anchor="middle" class="title">Still Building</text>
-    <text x="68" y="99" text-anchor="middle" class="value">10</text>
+    <text x="68" y="99" text-anchor="middle" class="value">14</text>
     <text x="68" y="116" text-anchor="middle" class="subtitle">active this year</text>
   </g>
   <g transform="translate(760 42)">
